@@ -1,0 +1,6 @@
+{
+  "name": "Conecta Recife - LICES Gestão de Resíduos",
+  "description": "Plataforma de Gestão de Resíduos, Cadastro de Catadores e Licenciamento da Prefeitura do Recife (LICES).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
